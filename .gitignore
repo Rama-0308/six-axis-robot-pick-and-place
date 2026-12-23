@@ -1,0 +1,6 @@
+build/
+install/
+log/
+.vscode/
+__pycache__/
+src/six_axis_robot_commander_cpp/

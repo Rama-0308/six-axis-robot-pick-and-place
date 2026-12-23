@@ -1,0 +1,23 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: six_axis_robot_description
+    relative_path: urdf/six_axis_robot.urdf.xacro
+  srdf:
+    relative_path: config/six_axis_robot.srdf
+  package_settings:
+    author_name: rama
+    author_email: rama@gmail.com
+    generated_timestamp: 1797928982
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position

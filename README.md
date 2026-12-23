@@ -2,6 +2,8 @@
 
 Pick and place with a 6-DOF arm using ROS 2 and MoveIt 2.
 
+![Demo](media/demo.gif)
+
 ## Packages
 - six_axis_robot_description: URDF/Xacro model of the arm and gripper
 - six_axis_robot_moveit_config: MoveIt 2 configuration
